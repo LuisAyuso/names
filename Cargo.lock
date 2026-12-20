@@ -379,9 +379,9 @@ checksum = "f27ae1dd37df86211c42e150270f82743308803d90a6f6e6651cd730d5e1732f"
 
 [[package]]
 name = "dfui"
-version = "0.4.0"
+version = "0.4.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c59e53eca597b44100c76822e8cdd6a370d3e2de9eb1fc9b639fe003bbf605b7"
+checksum = "3fc8ca5149de9ebea7da8fe91df876d0b87b0a834fce2f87038883a64b777897"
 dependencies = [
  "arboard",
  "bytemuck",
