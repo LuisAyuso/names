@@ -7,9 +7,10 @@ edition = "2024"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-dfui = "0.4.2"
+dfui = "0.5"
 
 [target.'cfg(target_os = "android")'.dependencies]
+dfui-android-glue = "0.5"
 android_logger = "0.15"
 log = "0.4"
 

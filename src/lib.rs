@@ -936,10 +936,10 @@ fn paint_card(cx: &mut PaintCx, r: Rect, wall: &Wallpaper, name: &str, tint: Col
 
 #[cfg(target_os = "android")]
 #[unsafe(no_mangle)]
-fn android_main(app: dfui::AndroidApp) {
+fn android_main(app: dfui_android_glue::AndroidApp) {
     android_logger::init_once(
         android_logger::Config::default().with_max_level(log::LevelFilter::Info),
     );
     let dir = app.internal_data_path().unwrap_or_else(|| ".".into());
-    dfui::run_android(self::app(&dir.join("names.txt")), app);
+    dfui_android_glue::run(self::app(&dir.join("names.txt")), app);
 }
